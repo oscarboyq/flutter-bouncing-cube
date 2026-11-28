@@ -23,6 +23,22 @@ From the **CodeRenderStudio** YouTube channel.
 
 The code in `stage1_bouncing_box.dart` is exactly the code shown on screen in the video.
 
+## Requirements (tested with)
+
+| Tool | Version |
+|---|---|
+| Flutter | 3.50.1 (stable) |
+| Dart | 3.14.0 |
+| Gradle | 9.5.0 |
+| Android Gradle Plugin | 9.3.1 |
+| Kotlin | 2.4.20 |
+| Java (JDK) | 17 |
+| Android | min SDK 24 (Android 7.0), target SDK 36 |
+
+If your Flutter is newer or older and the Android build complains about the Gradle or plugin
+version, run `flutter create .` inside this folder. It refreshes the Android build files for your
+Flutter version and leaves the code in `lib/` alone.
+
 ## Run it
 
 You need [Flutter](https://docs.flutter.dev/get-started/install) installed.
