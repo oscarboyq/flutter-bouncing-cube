@@ -17,7 +17,7 @@ From the **CodeRenderStudio** YouTube channel.
 
 | Stage | File | What it shows | Video |
 |---|---|---|---|
-| 1 | [`lib/stage1_bouncing_box.dart`](lib/stage1_bouncing_box.dart) | A flat box on a raw `Ticker`: delta time, `velocity * dt`, wall bounce with `abs()`, `LayoutBuilder` for the screen size | Part 2 *(link coming soon)* |
+| 1 | [`lib/stage1_bouncing_box.dart`](lib/stage1_bouncing_box.dart) | A flat box on a raw `Ticker`: delta time, `velocity * dt`, wall bounce with `abs()`, `LayoutBuilder` for the screen size | Part 1 *(link coming soon)* |
 | 2 | [`lib/stage2_spinning_card.dart`](lib/stage2_spinning_card.dart) | The box becomes a card that spins with `Matrix4` | Next video *(coming soon)* |
 | 3 | [`lib/stage3_cube.dart`](lib/stage3_cube.dart) | Six faces in a `Stack` form a 3D cube that tumbles and bounces | Next video *(coming soon)* |
 
